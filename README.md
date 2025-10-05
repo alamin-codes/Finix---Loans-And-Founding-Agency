@@ -11,7 +11,7 @@ It works smoothly on all devices starting from **320px screens (small phones)** 
 ---
 
 ## 🚀 Live Demo  
-🔗 [Click here to view live project](https://alamin-codes.github.io/Finix_Loans_And_Founding_Agency.git)  
+🔗 [Click here to view live project](https://alamin-codes.github.io/Finix---Loans-And-Founding-Agency.git)  
 
 ---
 
@@ -47,6 +47,6 @@ It works smoothly on all devices starting from **320px screens (small phones)** 
 ## 🧑‍💻 How to Run Locally
 1. Clone the repo:
    ```bash
-   git clone https://github.com/alamin-codes/Finix_Loans_And_Founding_Agency.git
+   git clone https://github.com/alamin-codes/Finix---Loans-And-Founding-Agency.git
 
 
