@@ -11,7 +11,7 @@ It works smoothly on all devices starting from **320px screens (small phones)** 
 ---
 
 ## 🚀 Live Demo  
-🔗 [Click here to view live project](https://alamin-codes.github.io/Finix---Loans-And-Founding-Agency.git)  
+🔗 [Click here to view live project](https://alamin-codes.github.io/Finix---Loans-And-Founding-Agency/)  
 
 ---
 
